@@ -1,0 +1,41 @@
+name: dkd_finemap
+channels:
+  - conda-forge
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.10
+  - r-base=4.3
+  - r-essentials
+  - r-devtools
+  - r-biocmanager
+  - r-data.table
+  - r-yaml
+  - r-optparse
+  - r-ggplot2
+  - r-dplyr
+  - r-tidyr
+  - r-purrr
+  - plink2
+  - plink
+  - bcftools
+  - samtools
+  - htslib
+  - ucsc-liftover
+  - wget
+  - curl
+  - git
+  - cmake
+  - make
+  - gxx_linux-64
+  - gcc_linux-64
+  - pandas
+  - scipy
+  - pyyaml
+  - pip
+  - h5py
+  - numpy
+  - matplotlib
+  - seaborn
+  - r-r.utils
+  - unzip

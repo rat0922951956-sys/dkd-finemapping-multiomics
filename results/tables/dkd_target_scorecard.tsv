@@ -1,0 +1,31 @@
+gene	ensembl_id	compartment_specificity	max_pip	dim1_susiex_pip_ge_05	dim2_kidney_meqtl	dim3_compartment_eqtl	dim4_snatac_open_chromatin	dim5_dkd_scrna_de	dim6_kidney_cismr	total_score_max6	priority_tier	best_de_celltype	best_de_log2fc	best_de_fdr	best_cismr_outcome	best_cismr_beta	best_cismr_fdr	sm_or_ab_tractable	n_clinical_candidates	top_drugs
+GP2	ENSG00000169347	Shared_Tubule_Glomerulus	1.0	True	True	True	True	True	True	6	Tier_1_HighConfidence	TAL	-0.4201	1.05e-13	DM_eGFR_CKDGen	-0.142	1.06e-95	True	0	
+UMOD	ENSG00000169344	Shared_Tubule_Glomerulus	1.0	True	True	True	True	True	True	6	Tier_1_HighConfidence	All_Nuclei	-0.2993	6.65e-22	DM_eGFR_CKDGen	-0.1361	6.61e-88	True	0	
+TBX2	ENSG00000121068	Tubule_specific	0.9981	True	True	True	True	True	True	6	Tier_1_HighConfidence	All_Nuclei	0.3716	4.64e-18	DM_eGFR_CKDGen	-0.0219	4.88e-06	False	0	
+LARP4B	ENSG00000107929	Shared_Tubule_Glomerulus	0.9932	True	True	True	True	True	True	6	Tier_1_HighConfidence	PT	0.3973	8.06e-18	DM_eGFR_CKDGen	-0.0404	3.31e-11	False	0	
+SLC34A1	ENSG00000131183	Shared_Tubule_Glomerulus	0.5061	True	True	True	True	True	True	6	Tier_1_HighConfidence	All_Nuclei	-0.3903	7.04e-09	DM_eGFR_CKDGen	0.023	7.89e-12	True	0	
+RP11-332H18.4	ENSG00000267280	Shared_Tubule_Glomerulus	0.9981	True	True	True	True	False	True	5	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0065	1.27e-04	False	0	
+PPCDC	ENSG00000138621	Glomerulus_specific	0.9748	True	False	True	True	True	True	5	Tier_1_HighConfidence	PT	0.1058	1.81e-03	DM_eGFR_CKDGen	-0.013	1.01e-03	True	0	
+C4orf22	ENSG00000197826	Tubule_specific	0.7407	True	True	True	True	False	True	5	Tier_1_HighConfidence				DM_eGFR_CKDGen	0.0113	5.86e-11	True	0	
+FGF5	ENSG00000138675	Shared_Tubule_Glomerulus	0.7407	True	True	True	True	False	True	5	Tier_1_HighConfidence				DM_eGFR_CKDGen	0.006	5.26e-09	True	0	
+F12	ENSG00000131187	Tubule_specific	0.6748	True	True	True	True	False	True	5	Tier_1_HighConfidence				DM_eGFR_CKDGen	0.0313	2.30e-12	True	2	BISMUTH SUBGALLATE (WITHDRAWAL); HUMAN C1-ESTERASE INHIBITOR (APPROVAL)
+RGS14	ENSG00000169220	Shared_Tubule_Glomerulus	0.5061	True	True	True	True	False	True	5	Tier_1_HighConfidence				DM_eGFR_CKDGen	0.0221	1.02e-09	True	0	
+BICC1	ENSG00000122870	Shared_Tubule_Glomerulus	0.3436	False	True	True	True	True	True	5	Tier_1_HighConfidence	TAL	0.3934	3.28e-23	Clinical_DKD_FinnGen	-0.4486	5.87e-04	False	0	
+AC074117.10	ENSG00000234072	Shared_Tubule_Glomerulus	0.9866	True	True	True	False	False	True	4	Tier_1_HighConfidence				DM_UACR_CKDGen	0.0713	9.51e-05	False	0	
+ATRAID	ENSG00000138085	Glomerulus_specific	0.9866	True	True	True	False	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0057	3.61e-02	True	0	
+NRBP1	ENSG00000115216	Shared_Tubule_Glomerulus	0.9866	True	True	True	False	False	True	4	Tier_1_HighConfidence				DM_UACR_CKDGen	0.2391	7.12e-07	False	0	
+MPI	ENSG00000178802	Tubule_specific	0.9748	True	False	True	True	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	0.0103	1.33e-03	True	0	
+RPP25	ENSG00000178718	Shared_Tubule_Glomerulus	0.9748	True	False	True	True	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0052	9.47e-04	False	0	
+MYH7B	ENSG00000078814	Tubule_specific	0.6569	True	True	True	False	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0031	1.41e-02	True	3	MAVACAMTEN (PHASE_4); DANICAMTIV (PHASE_2_3); OMECAMTIV MECARBIL (APPROVAL)
+UNCX	ENSG00000164853	Shared_Tubule_Glomerulus	0.3322	False	True	True	True	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0211	7.55e-16	False	0	
+CCDC158	ENSG00000163749	Glomerulus_specific	0.3165	False	True	True	True	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	0.016	1.14e-10	False	0	
+ANXA9	ENSG00000143412	Shared_Tubule_Glomerulus	0.2949	False	True	True	True	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0165	2.13e-04	True	0	
+MAP3K11	ENSG00000173327	Tubule_specific	0.1827	False	True	True	True	False	True	4	Tier_1_HighConfidence				DM_eGFR_CKDGen	-0.0478	2.97e-09	True	1	CEP-1347 (PHASE_2_3)
+RPS26	ENSG00000197728	Shared_Tubule_Glomerulus	0.118	False	True	True	True	True	False	4	Tier_1_HighConfidence	All_Nuclei	-0.3292	1.36e-03				True	5	ATALUREN (WITHDRAWAL); MT-3724 (PHASE_2); CITATUZUMAB BOGATOX (PHASE_1); ZOLIMOMAB ARITOX (PHASE_2); ELX-02 (PHASE_2)
+TPPP	ENSG00000171368	Shared_Tubule_Glomerulus	0.5	True	False	True	True	False	False	3	Tier_2_Moderate							False	0	
+BAIAP2L2	ENSG00000128298	Shared_Tubule_Glomerulus	0.2848	False	False	True	False	True	True	3	Tier_2_Moderate	PT	0.1577	3.36e-04	DM_eGFR_CKDGen	0.0143	8.22e-05	True	0	
+AP4M1	ENSG00000221838	Shared_Tubule_Glomerulus	0.1039	False	True	True	False	False	True	3	Tier_2_Moderate				Clinical_DKD_FinnGen	0.4494	3.71e-05	True	0	
+PMS2P1	ENSG00000078319	Tubule_specific	0.1039	False	True	True	False	False	True	3	Tier_2_Moderate				Clinical_DKD_FinnGen	0.1065	6.49e-03	False	0	
+TAF6	ENSG00000106290	Shared_Tubule_Glomerulus	0.1039	False	True	True	False	False	True	3	Tier_2_Moderate				Clinical_DKD_FinnGen	0.5026	1.64e-05	True	0	
+CNPY4	ENSG00000166997	Glomerulus_specific	0.1028	False	True	True	False	False	True	3	Tier_2_Moderate				Clinical_DKD_FinnGen	0.2714	5.88e-03	True	0	
+GPN1	ENSG00000198522	Tubule_specific	0.234	False	True	True	False	False	False	2	Tier_2_Moderate							False	0	

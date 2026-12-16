@@ -1,0 +1,128 @@
+project_name: "DKD_CrossAncestry_FineMapping_scMultiomics"
+genome_build: "GRCh38"
+threads: 16
+
+paths:
+  raw_dir: "data/raw"
+  ref_dir: "data/ref"
+  processed_dir: "data/processed"
+  munged_dir: "data/processed/munged"
+  mtcojo_dir: "data/processed/mtcojo"
+  loci_dir: "data/processed/loci"
+  ld_cache_dir: "data/processed/ld_cache"
+  susiex_out_dir: "results/susiex"
+  susie_single_out_dir: "results/susie_single"
+  tables_dir: "results/tables"
+  figures_dir: "results/figures"
+  logs_dir: "logs"
+  tools:
+    susiex_bin: "env/bin/SuSiEx"
+    gcta_bin: "env/bin/gcta64"
+    metal_bin: "env/bin/metal"
+    ldsc_dir: "env/ldsc"
+    plink2_bin: "plink2"
+
+qc:
+  info_min: 0.6
+  maf_min: 0.005
+  palindromic_maf_max: 0.42
+  p_locus: 5.0e-8
+  p_suggestive: 1.0e-6
+  window_kb: 500
+  mhc_region: "chr6:25000000-34000000"
+  mhc_chr: 6
+  mhc_start: 25000000
+  mhc_end: 34000000
+  kriging_loglr_max: 2.0
+  kriging_z_min: 2.0
+
+standardized_columns:
+  # 1-based column indices exported by scripts/01_qc_munge/munge_sumstats.R
+  order: ["CHR", "SNP", "BP", "A1", "A2", "EAF", "BETA", "SE", "P", "N"]
+  chr_col: 1
+  snp_col: 2
+  bp_col: 3
+  a1_col: 4
+  a2_col: 5
+  eaf_col: 6
+  eff_col: 7
+  se_col: 8
+  pval_col: 9
+  n_col: 10
+
+susiex:
+  level: 0.95
+  n_sig: 5
+  pval_thresh: 1.0e-5
+  maf_thresh: 0.005
+  pip_high: 0.5
+  pip_very_high: 0.8
+  max_iter: 100
+  min_purity: 0.5
+  parallel_jobs: 4
+
+coloc:
+  pp_h4_min: 0.8
+  window_kb: 500
+
+cis_mr:
+  p_instrument: 5.0e-8
+  clump_kb: 10000
+  clump_r2: 0.001
+  cis_window_kb: 1000
+
+ld_panels:
+  EUR: "data/ref/1kg_grch38/1KG_EUR_GRCh38"
+  EAS: "data/ref/1kg_grch38/1KG_EAS_GRCh38"
+  AFR: "data/ref/1kg_grch38/1KG_AFR_GRCh38"
+
+cohorts:
+  layer_a_clinical_dkd:
+    finngen_r13_eur:
+      ancestry: "EUR"
+      trait_type: "binary"
+      endpoint: "DM_NEPHROPATHY_EXMORE"
+      raw_path: "data/raw/finngen/finngen_R13_DM_NEPHROPATHY_EXMORE.gz"
+      munged_path: "data/processed/munged/DKD_EUR_FinnGenR13.tsv.gz"
+      overlap_note: "Contains Finnish individuals; avoid meta-analyzing directly with FinnDiane subset in GENIE without overlap correction"
+    bbj_dn_eas:
+      ancestry: "EAS"
+      trait_type: "binary"
+      n_case: 220
+      n_ctrl: 132764
+      raw_path: "data/raw/bbj/BBJ_Diabetic_nephropathy.txt.gz"
+      munged_path: "data/processed/munged/DKD_EAS_BBJ.tsv.gz"
+      overlap_note: "Low binary case count (220 cases); pair with Layer B BBJ eGFR and CKDGen DM-eGFR/UACR for SuSiEx power"
+    genie_salem2019_eur:
+      ancestry: "EUR"
+      trait_type: "binary"
+      raw_path: "data/raw/genie/Salem2019_DKD_All_vs_Ctrl.txt.gz"
+      munged_path: "data/processed/munged/DKD_EUR_GENIE.tsv.gz"
+      overlap_note: "Includes FinnDiane; check LDSC intercept against FinnGen before pooling"
+  layer_b_quantitative_renal:
+    ckdgen_dm_egfr:
+      ancestry: "MULTI"
+      trait_type: "quantitative"
+      raw_path: "data/raw/ckdgen/meta_egfr_dmstrat_stage1plus2.txt.gz"
+      munged_path: "data/processed/munged/eGFR_DM_CKDGen.tsv.gz"
+    ckdgen_dm_uacr:
+      ancestry: "MULTI"
+      trait_type: "quantitative"
+      raw_path: "data/raw/ckdgen/Teumer2019_UACR_DM.txt.gz"
+      munged_path: "data/processed/munged/UACR_DM_CKDGen.tsv.gz"
+    bbj_egfr_eas:
+      ancestry: "EAS"
+      trait_type: "quantitative"
+      raw_path: "data/raw/bbj/BBJ_eGFR.txt.gz"
+      munged_path: "data/processed/munged/eGFR_EAS_BBJ.tsv.gz"
+  t2d_adjustment:
+    t2dggi_eur:
+      ancestry: "EUR"
+      trait_type: "binary"
+      raw_path: "data/raw/t2dggi/Suzuki2024_T2D_EUR.txt.gz"
+      munged_path: "data/processed/munged/T2D_EUR.tsv.gz"
+    t2dggi_eas:
+      ancestry: "EAS"
+      trait_type: "binary"
+      raw_path: "data/raw/t2dggi/Suzuki2024_T2D_EAS.txt.gz"
+      munged_path: "data/processed/munged/T2D_EAS.tsv.gz"
